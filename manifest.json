@@ -1,7 +1,7 @@
 {
-  "version": "13.44.0",
-  "url": "https://irfansipai.github.io/fieldsync-updates/bundles/bundle-13.44.0.zip",
-  "checksum": "4be56bb2dd962d684b55014616e002458aa604497270c377f2bc84b996cae3cd",
+  "version": "14.0.0",
+  "url": "https://irfansipai.github.io/fieldsync-updates/bundles/bundle-14.0.0.zip",
+  "checksum": "b3be9d086221a1b88ca08256513d3f2fd9a4855c741d66fbcbdeb4d0c6540d34",
   "persistent_assets": {
     "mediapipe/vision_wasm_internal.js": {
       "url": "https://irfansipai.github.io/fieldsync-updates/assets/mediapipe/vision_wasm_internal.js/e170ee67dd4e16c1",
